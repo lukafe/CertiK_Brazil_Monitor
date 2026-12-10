@@ -5,8 +5,10 @@
 name: monitor
 
 on:
-  schedule:
-    - cron: "0 */4 * * *"
+  # Agendamento desligado em 10/dez/2026 a pedido do Lucas (parar o consumo da API do Gemini).
+  # Para religar, volte com:
+  #   schedule:
+  #     - cron: "0 */4 * * *"
   workflow_dispatch:
 
 concurrency:
